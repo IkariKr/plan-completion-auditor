@@ -1,4 +1,4 @@
 interface:
   display_name: "Plan Completion Auditor"
   short_description: "Audit plans against diffs and keep work moving"
-  default_prompt: "Use $plan-completion-auditor to audit the current plan against the code diff, fix incomplete items, and verify completed work."
+  default_prompt: "Use $plan-completion-auditor to audit the current plan against the code diff, treat checked items as claims rather than facts, reject 'works but obviously subpar' implementations, fix incomplete items, and verify completed work with concrete evidence."
